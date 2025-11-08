@@ -13,7 +13,7 @@ const App: React.FC = () => {
 
       <InfoImage
         src="/super.jpeg"
-        info="Simbolo de Superman, el es un superheroe con fuerza sobrehumana, la capacidad de volar y casi invulnerabilidad, este simbolo es considerado ESPERANZA."
+        info="Superman es un superheroe con fuerza sobrehumana, la capacidad de volar y casi invulnerabilidad, cuya identidad secreta es Clark Kent. Originario del planeta Krypton, es conocido por sus poderes como la vision de calor, la vision de rayos X y el superaliento. Adopta el nombre de Clark Kent al ser criado en la Tierra, donde usa sus habilidades para proteger a la humanidad. "
         position={{ x: 0, y: 1.5, z: -3 }}
       />
     </Scene>
